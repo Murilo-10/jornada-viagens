@@ -15,7 +15,7 @@ a.logo{
 
 }
 
-div.navegation-menu{
+div.navigation-menu{
     margin-top: 24px;
 }
 
@@ -36,11 +36,36 @@ nav{
     list-style: none;
 }
 
-.list-links a{
-    color: var(--text-secondary-color);
-    text-decoration: none;
-}
-
 .list-links li{
     margin: 16px 0;
+}
+
+.list-links li a{
+    color: var(--text-secondary-color);
+    text-decoration: none;
+    font-weight: var(--menu-text-weight);
+    font-size: 24px;
+}
+
+
+@media screen and (min-width:768px) {
+    div.navigation-menu{
+        margin-top: 0;
+        width: 467px;
+    }    
+    div.navigation-menu label{
+        display: none;
+    }
+    div.navigation-menu nav{
+        display: block;
+    }
+    div.navigation-menu ul{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0;
+    }
+    div.navigation-menu li{
+        margin: 0;
+    }
 }
