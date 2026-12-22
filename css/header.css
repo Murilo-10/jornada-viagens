@@ -8,11 +8,14 @@ header{
     position: relative;
 }
 
-a.logo{
-    display: inline-block;
+.img-mobile{
+    display: block;
     width: 68px;
     height: 64px;
+}
 
+.img-desktop{
+    display: none;
 }
 
 div.navigation-menu{
@@ -68,4 +71,31 @@ nav{
     div.navigation-menu li{
         margin: 0;
     }
+    div.navigation-menu a:hover{
+        color: var(--button-primary-color);
+    }
+}
+
+@media screen and (min-width:1024px) {
+    header{
+        padding: 38px 120px;
+    }
+    .logo{
+        width: 260px;
+        height: 64px;
+    }
+    .img-mobile{
+        display: none;
+    }
+    .img-desktop{
+        display: block;
+    }
+
+}
+
+@media  and (min-width: 1920px) {
+    header{
+        padding: 38px 165px;
+    }
+    
 }
