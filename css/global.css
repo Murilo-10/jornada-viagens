@@ -39,7 +39,22 @@ button{
   box-sizing: border-box;
 }
 
-body {
+body{
   font-family: "Montserrat";
   color: var(--text-primary-color);
+}
+
+div.section-tittle h2{
+  font-size: 28px;
+  font-weight: var(--title-weight);
+  margin: 0;
+  text-align: center;
+}
+
+div.section-tittle hr{
+  background-color: var(--button-secondary-color);
+  width: 180px;
+  height: 4px;
+  border: none;
+  margin: 16px auto 32px;
 }
