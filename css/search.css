@@ -1,3 +1,7 @@
+section.search{
+    margin: 88px auto 0;
+}
+
 .search-menu{
     display: flex;
     justify-content: center;
