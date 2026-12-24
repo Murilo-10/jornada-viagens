@@ -1,13 +1,8 @@
-.search{
-    margin-top: 88px; 
-}
-
 .search-menu{
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
     gap: 24px;
-    margin-top: 32px; 
 }
 
 .search-card{
