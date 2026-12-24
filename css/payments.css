@@ -39,7 +39,7 @@
     }
 }
 
-@media screen and (min-width:1440px) {
+@media screen and (min-width:1024px) {
     .payments .content-container{
         flex-direction: row;
         justify-content: space-between;
@@ -51,12 +51,12 @@
         width: 790px;
     }
     .payments .content-container div.image-gallery .first{
-        background: url(../img/image-bag-tablet.png) no-repeat center / cover;
+        background: url(../img/image-bag-desktop.png) no-repeat center / cover;
     }
     .payments .content-container div.image-gallery .second{
-        background: url(../img/image-passport-tablet.png) no-repeat center / cover;
+        background: url(../img/image-passport-desktop.png) no-repeat center / cover;
     }
     .payments .content-container div.image-gallery .thirdy{
-        background: url(../img/image-persons-tablet.jpg)no-repeat bottom / cover;
+        background: url(../img/image-persons-desktop.png)no-repeat bottom / cover;
     }
 }
