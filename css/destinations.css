@@ -26,7 +26,7 @@ section.destinations{
     margin-bottom: 24px;
 }
 
-.destinantions-items .item header h4{
+.destinantions-items .item header h3{
     font-size: 24px;
     font-weight: var(--title-weight);
     text-align: left;
