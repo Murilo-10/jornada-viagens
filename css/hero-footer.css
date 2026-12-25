@@ -3,6 +3,7 @@ div.hero-footer-image{
     height: 400px;
     background: url(../img/footer-mobile-image.png) no-repeat;
     background-size: cover;
+    margin: 0px;
 }
 
 @media screen and (min-width: 768px) {
