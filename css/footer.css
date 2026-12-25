@@ -1,0 +1,42 @@
+footer{
+    display: flex;
+    padding: 32px;
+
+    background-color: var(--background-tertiary-color);
+    color: var(--text-secondary-color);
+}
+
+footer .footer-container{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    margin: 0 auto;
+
+    width: 348px;
+}
+
+footer .footer-container .footer-image-bussola{
+    width: 162px;
+    height: 40px;
+    background: url(../img/bussola-jornada-viagens.png) no-repeat;
+    background-size: contain;
+    background-position: center;
+    margin: 8px auto;
+}
+
+footer .footer-container .content-text p{
+    margin: 8px 0;
+}
+
+footer .footer-container nav.socials{
+    display: block;
+    color: var(--text-secondary-color);
+    margin: 0 auto;
+    width: 165px;
+    height: 76px;
+}
+
+footer .footer-container nav.socials .text-socials{
+    font-size: 16px;
+    margin: 32px 0 16px 0;
+}
