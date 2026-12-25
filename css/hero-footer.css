@@ -1,0 +1,32 @@
+div.hero-footer-image{
+    width: 100%;
+    height: 400px;
+    background: url(../img/footer-mobile-image.png) no-repeat;
+    background-size: cover;
+}
+
+@media screen and (min-width: 768px) {
+    div.hero-footer-image{
+        height: 620px;
+        background: url(../img/footer-tablet-image.png) no-repeat;
+        background-size: cover;
+    }
+}
+
+@media screen and (min-width: 1024px) {
+    div.hero-footer-image{
+        height: 600px;
+        background: url(../img/footer-desktop-image.png) no-repeat;
+        background-size: cover;
+
+    }
+}
+
+@media screen and (min-width: 1920px) {
+    div.hero-footer-image{
+        height: 620px;
+        background: url(../img/footer-desktop-image.png) no-repeat;
+        background-position: bottom;
+        background-size: cover;
+    }
+}
