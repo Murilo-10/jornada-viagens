@@ -108,3 +108,28 @@ section.payments .content-container .image-gallery .thirdy{
         font-size: 28px;
     }    
 }
+
+/* HERO BOTTOM */
+
+.hero-footer{
+    background: url(../img/destinations-hero-bottom.png) center / cover no-repeat;
+    width: 100%;
+    height: 400px;
+    margin-bottom: 0;
+}
+
+@media screen and (min-width:768px) {
+    .hero-footer{
+        background: url(../img/destinations-hero-bottom-tablet.png) center / cover no-repeat;
+    }
+}
+
+@media screen and (min-width:1024px) {
+    .hero-footer{
+        background: url(../img/destinations-hero-bottom-desktop.png) center / cover no-repeat;
+        height: 600px;
+    }
+}
+
+/* FOOTER */
+
