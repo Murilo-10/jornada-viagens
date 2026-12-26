@@ -101,4 +101,10 @@ section.payments .content-container .image-gallery .thirdy{
     }    
 }
 
-/*  */
+/* TESTIMONIALS */
+
+@media screen and (min-width:1440px) {
+    .testimonial-container article footer .profile-content .rating .star{
+        font-size: 28px;
+    }    
+}
