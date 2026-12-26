@@ -1,33 +1,22 @@
-div.hero-footer-image{
+section.hero-footer{
+    background: url(../img/footer-mobile-image.png) center / cover no-repeat;
     width: 100%;
     height: 400px;
-    background: url(../img/footer-mobile-image.png) no-repeat;
-    background-size: cover;
-    margin: 0px;
+    margin-bottom: 0;
 }
 
 @media screen and (min-width: 768px) {
-    div.hero-footer-image{
+    section.hero-footer{
         height: 620px;
-        background: url(../img/footer-tablet-image.png) no-repeat;
+        background: url(../img/footer-tablet-image.png) center / cover no-repeat;
         background-size: cover;
     }
 }
 
 @media screen and (min-width: 1024px) {
-    div.hero-footer-image{
+    section.hero-footer{
         height: 600px;
-        background: url(../img/footer-desktop-image.png) no-repeat;
-        background-size: cover;
+        background: url(../img/footer-desktop-image.png) center / cover no-repeat;
 
-    }
-}
-
-@media screen and (min-width: 1920px) {
-    div.hero-footer-image{
-        height: 620px;
-        background: url(../img/footer-desktop-image.png) no-repeat;
-        background-position: bottom;
-        background-size: cover;
     }
 }
