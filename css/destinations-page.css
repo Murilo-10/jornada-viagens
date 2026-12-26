@@ -1,0 +1,135 @@
+/* ESTILIZA UNDERLINE DO HEADER */
+
+.list-links li a.underline{
+    text-decoration: underline;
+}
+
+/* ESTILIZA HERO */
+
+.hero{
+    background: url(../img/destinations-banner-hero-mobile.png) center / cover no-repeat;
+    width: 100%;
+}
+
+.hero .section-hero{
+    padding: 65px 24px;
+}
+
+.hero .section-hero .section-title h1{
+  font-size: 48px;
+  font-weight: var(--title-weight);
+  text-align: left;
+  color: var(--text-secondary-color);
+}
+
+.hero .section-hero hr{
+    margin: 16px 0 32px;
+}
+
+.hero .section-hero p.content-text{
+    color: var(--text-secondary-color);
+    text-align: left;
+}
+
+@media screen and (min-width:768px) {
+    .hero{
+        background: url(../img/destinations-banner-hero-tablet.png) center / cover no-repeat;
+
+    }
+    .hero .section-hero{
+        padding: 158px 95px;
+    }
+    .hero .section-hero .section-title h1{
+        
+    }
+
+    .hero .section-hero p.content-text{
+        font-size: 32px;
+        line-height: 150%;
+    }
+}
+
+@media screen and (min-width:1024px){
+    .hero{
+        background: url(../img/destinations-banner-hero.png) center / cover no-repeat;
+    }
+    .hero .section-hero p.content-text{
+        width: 579px;
+    }
+}
+
+/* EXCURSION DESTINATIONS ESTILIZADO POR DESTINATION.CSS */
+
+.excursion-destinations .destinantions-items{
+    margin: 24px;
+}
+
+/* PAYMENTS */
+
+.payments .content-container{
+    margin: 24px;
+}
+
+.payments .content-container .text-content .value{
+    font-size: 40px;
+    margin-bottom: 24px;
+}
+
+.payments .content-container .button{
+    margin-top: 24px;
+}
+
+section.payments .content-container .image-gallery .first{
+    background: url(../img/payments-first.png) center / cover no-repeat;
+}
+section.payments .content-container .image-gallery .second{
+    background: url(../img/payments-second.png) center / cover no-repeat;
+}
+section.payments .content-container .image-gallery .thirdy{
+    background: url(../img/payments-thirdy.png) center / cover no-repeat;
+}
+
+@media screen and (min-width:768px) {
+    .payments .content-container .button{ 
+        width: 280px;
+    }    
+}
+
+@media screen and (min-width:1024px) {
+    .payments .content-container .button{ 
+        margin: 10px;
+    }    
+}
+
+/* TESTIMONIALS */
+
+@media screen and (min-width:1440px) {
+    .testimonial-container article footer .profile-content .rating .star{
+        font-size: 28px;
+    }    
+}
+
+/* HERO BOTTOM */
+
+.hero-footer{
+    background: url(../img/destinations-hero-bottom.png) center / cover no-repeat;
+    width: 100%;
+    height: 400px;
+    margin-bottom: 0;
+}
+
+@media screen and (min-width:768px) {
+    .hero-footer{
+        background: url(../img/destinations-hero-bottom-tablet.png) center / cover no-repeat;
+    }
+}
+
+@media screen and (min-width:1024px) {
+    .hero-footer{
+        background: url(../img/destinations-hero-bottom-desktop.png) center / cover no-repeat;
+        height: 600px;
+    }
+}
+
+/* FOOTER */
+
